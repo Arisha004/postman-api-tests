@@ -1,12 +1,10 @@
-# Postman API Testing Assignment  
-**By:** Arisha Mumtaz   
-**Course:** QA Internship Project  
-**Submission Date:** 16th October 2025  
+# Postman API Testing 
+
 
 ---
 
 ##  Project Overview  
-This project was created as part of my QA internship assignment to perform **API testing using Postman**.  
+This project was created to perform **API testing using Postman**.  
 It includes practical work with multiple HTTP methods, variable handling, scripting, assertions, and API chaining.
 ***NOTE***: I have used another api for testing as the one that was provided was giving "Missing Authrorization header so upon confirming with mentors i selected other one.
 
@@ -106,9 +104,7 @@ https://github.com/arishamumtaz/Postman_Assignment4
 
 ## Conclusion
 
-This assignment helped me understand the complete API testing flow — from creating requests, using variables, scripting validations, to chaining responses.
+This project helped me understand the complete API testing flow  from creating requests, using variables, scripting validations, to chaining responses.
 It also improved my practical understanding of Postman and QA automation concepts.
 
-Completed by:
-Arisha Mumtaz
-QA Intern | 10 Pearls
+
