@@ -9,7 +9,7 @@ It includes practical work with multiple HTTP methods, variable handling, script
 
 ---
 
-##  Learning Objectives  
+ 
 Through this project, I learned how to:  
 - Create and manage **Postman collections**  
 - Use and handle **environment variables**  
