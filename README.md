@@ -77,7 +77,7 @@ pm.test("Response has id and title", function () {
 
 ---
 
-## Assignment Description
+## Project Description
 
 1. All methods (GET, POST, PUT, PATCH, DELETE) are successfully tested.
 
