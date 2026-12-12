@@ -95,11 +95,6 @@ pm.test("Response has id and title", function () {
 ├── Bookstore_Assignment4_Env.postman_environmentfinal
 └── README.md
 
-## Submission Links
-
-GitHub Repository:
-https://github.com/arishamumtaz/Postman_Assignment4
-
 
 ## Conclusion
 
